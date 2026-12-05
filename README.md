@@ -2,8 +2,8 @@
 
 Ce dépôt ne contient que les installateurs de l'app de bureau Kalepin, publiés dans les [Releases](https://github.com/Milou-dx/kalepin-desktop/releases).
 
-- **macOS** (Apple Silicon et Intel) : [Kalepin-mac-universal.dmg](https://github.com/Milou-dx/kalepin-desktop/releases/latest/download/Kalepin-mac-universal.dmg)
-- **Windows** (x64 et ARM64) : [Kalepin-windows.exe](https://github.com/Milou-dx/kalepin-desktop/releases/latest/download/Kalepin-windows.exe)
+- **macOS** : [Kalepin-mac-arm64.dmg](https://github.com/Milou-dx/kalepin-desktop/releases/latest/download/Kalepin-mac-arm64.dmg) (Apple Silicon) ou [Kalepin-mac-x64.dmg](https://github.com/Milou-dx/kalepin-desktop/releases/latest/download/Kalepin-mac-x64.dmg) (Intel)
+- **Windows** : [Kalepin-windows-x64.exe](https://github.com/Milou-dx/kalepin-desktop/releases/latest/download/Kalepin-windows-x64.exe) (x64) ou [Kalepin-windows-arm64.exe](https://github.com/Milou-dx/kalepin-desktop/releases/latest/download/Kalepin-windows-arm64.exe) (ARM64)
 
 Page de téléchargement : https://kalepin.orvanes.tech/desktop/
 
