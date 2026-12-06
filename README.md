@@ -1,3 +1,5 @@
+<p align="center"><img src="icon.png" width="128" alt="Kalepin"></p>
+
 # Kalepin pour Mac et Windows
 
 Ce dépôt ne contient que les installateurs de l'app de bureau Kalepin, publiés dans les [Releases](https://github.com/Milou-dx/kalepin-desktop/releases).
